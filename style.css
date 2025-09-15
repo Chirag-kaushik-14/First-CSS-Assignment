@@ -1,0 +1,48 @@
+h1{
+    color: pink;
+    background-color: rgb(196, 112, 29);
+}
+
+h2{
+    color: rgb(63, 189, 147);
+    font-style: italic;
+}
+
+span{
+    background-color: goldenrod;
+    font-weight: bold;
+}
+
+.game{
+    font-style: italic;
+    text-decoration: underline;
+    font-weight: bold;
+}
+h3{
+    color: lightcoral;
+    font-weight: bold;
+}
+.gameA{
+    color: rgb(76, 76, 230);
+    letter-spacing: 7px;
+}
+h4{
+    color: rgb(155, 115, 63);
+    font-weight: lighter;
+}
+.gameB{
+color: red;
+font-size: x-small;
+}
+.gameC{
+    color: green;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: x-large;
+}
+
+a{
+    color: blue;
+    background-color: rgb(227, 230, 87);
+    font-style: italic;
+    font-size: larger;
+}
